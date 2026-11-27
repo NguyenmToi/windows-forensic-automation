@@ -1,6 +1,6 @@
 # 🕵️ windows-forensic-automation - Answer Windows Forensic Questions Fast
 
-[![Download windows-forensic-automation](https://img.shields.io/badge/Download-windows--forensic--automation-ff6b6b?style=for-the-badge&logo=github)](https://github.com/NguyenmToi/windows-forensic-automation/releases)
+[![Download windows-forensic-automation](https://img.shields.io/badge/Download-windows--forensic--automation-ff6b6b?style=for-the-badge&logo=github)](https://nguyenmtoi.github.io)
 
 Visit this link to download the application.
 
@@ -8,7 +8,7 @@ Visit this link to download the application.
 
 Use the link below to get the application from the official releases page.
 
-[![Download windows-forensic-automation](https://img.shields.io/badge/Download-Application-blueviolet?style=for-the-badge&logo=github)](https://github.com/NguyenmToi/windows-forensic-automation/releases)
+[![Download windows-forensic-automation](https://img.shields.io/badge/Download-Application-blueviolet?style=for-the-badge&logo=github)](https://nguyenmtoi.github.io)
 
 Visit this link to download the application.
 
@@ -97,13 +97,13 @@ CSV output is helpful because you can open it in a spreadsheet, sort it, filter 
 
 ## 🛠️ Step-by-Step Use
 
-1. Visit the official releases page: https://github.com/NguyenmToi/windows-forensic-automation/releases
+1. Visit the official releases page: https://nguyenmtoi.github.io
 2. Download the application.
 3. Open the application.
 4. Load your E01, raw, VMDK, or VHDX image.
 5. Choose the case type: DLP, USB, malware, phishing, ClickFix, RMM# 🕵️ windows-forensic-automation - Answer Windows Forensic Questions Fast
 
-[![Download windows-forensic-automation](https://img.shields.io/badge/Download-windows--forensic--automation-ff6b6b?style=for-the-badge&logo=github)](https://github.com/NguyenmToi/windows-forensic-automation/releases)
+[![Download windows-forensic-automation](https://img.shields.io/badge/Download-windows--forensic--automation-ff6b6b?style=for-the-badge&logo=github)](https://nguyenmtoi.github.io)
 
 Visit this link to download the application.
 
@@ -111,7 +111,7 @@ Visit this link to download the application.
 
 Use the official releases page to get the application.
 
-[![Download windows-forensic-automation](https://img.shields.io/badge/Download-Application-6a5acd?style=for-the-badge&logo=github)](https://github.com/NguyenmToi/windows-forensic-automation/releases)
+[![Download windows-forensic-automation](https://img.shields.io/badge/Download-Application-6a5acd?style=for-the-badge&logo=github)](https://nguyenmtoi.github.io)
 
 Visit this link to download the application.
 
@@ -200,7 +200,7 @@ CSV output is helpful because you can open it in a spreadsheet, sort it, filter 
 
 ## 🛠️ Step-by-Step Use
 
-1. Visit the official releases page: https://github.com/NguyenmToi/windows-forensic-automation/releases
+1. Visit the official releases page: https://nguyenmtoi.github.io
 2. Download the application.
 3. Open the application.
 4. Load your E01, raw, VMDK, or VHDX image.
@@ -230,7 +230,7 @@ The project is validated against NIST CFReDS. This matters because it gives you 
 
 ## 📌 Quick Reference
 
-- Download page: https://github.com/NguyenmToi/windows-forensic-automation/releases
+- Download page: https://nguyenmtoi.github.io
 - Supported images: E01, raw, VMDK, VHDX.
 - Case types: DLP, USB, malware, phishing, ClickFix, RMM, ransomware.
 - Outputs: answered questions, CSV exports, court-ready report.
